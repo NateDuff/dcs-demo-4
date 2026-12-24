@@ -17,7 +17,7 @@ export default function Home() {
         <div className="absolute inset-0 bg-[radial-gradient(ellipse_at_top,_var(--tw-gradient-stops))] from-primary-500/20 via-transparent to-transparent"></div>
         <div className="relative max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 text-center">
           <h1 className="text-5xl md:text-7xl font-bold text-white mb-6 animate-fade-in-down">
-            <span data-text-key="hero.title">{t('hero.title', 'Launch Your ')}</span>
+            <span data-text-key="hero.title">{t('hero.title', 'Launch Your')}</span>{' '}
             <span className="text-transparent bg-clip-text bg-gradient-to-r from-primary-400 to-accent-400" data-text-key="hero.highlight">
               {t('hero.highlight', 'Tech Startup')}
             </span>
